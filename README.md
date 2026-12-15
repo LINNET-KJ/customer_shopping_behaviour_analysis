@@ -162,14 +162,12 @@ The SQL analysis covers several business questions, including:
 
 ### Customer Analysis
 
-* Customer segmentation into New, Returning, and Loyal customers
 * Repeat buyers and their subscription status
 * Average customer spending
 
 ### Product Analysis
 
 * Top 5 products based on average review rating
-* Top 3 most purchased products within each category
 * Products with the highest discount usage
 
 ### Purchase Analysis
@@ -201,8 +199,6 @@ customer_sql.sql
 The project includes connection approaches for:
 
 * PostgreSQL
-* MySQL
-* Microsoft SQL Server
 
 SQLAlchemy is used to connect Python with the respective databases and load the cleaned DataFrame into a `customer` table.
 
