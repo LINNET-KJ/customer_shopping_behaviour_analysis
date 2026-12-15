@@ -344,7 +344,7 @@ Refresh the data connection if required and interact with the dashboard using th
 * Data Transformation
 * Python & Pandas
 * SQL
-* PostgreSQL / MySQL / SQL Server
+* PostgreSQL 
 * SQLAlchemy
 * Business Analytics
 * Customer Segmentation
