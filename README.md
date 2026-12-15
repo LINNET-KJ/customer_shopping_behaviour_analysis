@@ -44,8 +44,6 @@ Additional analytical fields were created during data preparation, including:
 | **Python**           | Data loading, cleaning, transformation, and EDA |
 | **Pandas**           | Data manipulation and analysis                  |
 | **PostgreSQL**       | SQL-based business analysis                     |
-| **MySQL**            | SQL implementation                              |
-| **SQL Server**       | SQL implementation                              |
 | **SQLAlchemy**       | Database connectivity                           |
 | **Power BI**         | Interactive dashboard and visualization         |
 | **Jupyter Notebook** | Python-based analysis                           |
